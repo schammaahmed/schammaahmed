@@ -59,7 +59,7 @@
 <text x="86" y="28" fill="#c9d1d9" font-size="12.5" class="row" style="animation-delay:0.10s">schamma@github ~ $ neofetch</text>
 <line x1="20" y1="46" x2="470" y2="46" stroke="#21262d"/>
 <text x="20" y="78" fill="#58a6ff" font-size="12.5" font-weight="600" class="row" style="animation-delay:0.19s">Now</text>
-<text x="106" y="78" fill="#c9d1d9" font-size="12.5" class="row" style="animation-delay:0.19s">Software Developer· building in public</text>
+<text x="106" y="78" fill="#c9d1d9" font-size="12.5" class="row" style="animation-delay:0.19s">Software engineering intern · building in public</text>
 <text x="20" y="104" fill="#58a6ff" font-size="12.5" font-weight="600" class="row" style="animation-delay:0.28s">Focus</text>
 <text x="106" y="104" fill="#c9d1d9" font-size="12.5" class="row" style="animation-delay:0.28s">Backend systems, REST APIs, infrastructure</text>
 <text x="20" y="130" fill="#58a6ff" font-size="12.5" font-weight="600" class="row" style="animation-delay:0.37s">Stack</text>
